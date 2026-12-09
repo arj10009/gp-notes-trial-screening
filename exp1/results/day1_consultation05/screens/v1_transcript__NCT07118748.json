@@ -1,0 +1,161 @@
+{
+ "consult_id": "day1_consultation05",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The patient has periods and an Implanon contraceptive implant, so she is certainly female.",
+   "answer": "yes",
+   "quote": "Doctor: OK. At the moment, OK, fine. Um, are you still having periods?",
+   "quote_found": false
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient's age is never stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "She has lower tummy pain, is passing urine more often and has pinkish urine, and is being treated for a possible urine infection.",
+   "answer": "yes",
+   "quote": "I was peeing more, regularly",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Pregnancy and fever are possible but not confirmed, so the risk factors for a complicated infection are unclear.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Health insurance cover is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Signed consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "Urinary tract anomalies are not mentioned, and there is no complete medical history.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "Pregnancy is possible, and a test is advised but has not been done.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "She has never had these symptoms before.",
+   "answer": "no",
+   "quote": "I've never had these symptoms before.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Cancer is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "Immune status is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "Blood disorders are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "She feels hot and sweaty but has not measured her temperature, so a fever is not confirmed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "The pain is only below the belly button and has not spread anywhere else.",
+   "answer": "no",
+   "quote": "It hasn't spread anywhere else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "Kidney function is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Refusal of consent or earlier participation in the study is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

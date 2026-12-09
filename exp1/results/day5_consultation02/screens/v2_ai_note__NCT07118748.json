@@ -1,0 +1,161 @@
+{
+ "consult_id": "day5_consultation02",
+ "version": "v2_ai_note",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "No sex words are used, but having regular periods means the patient is biologically female.",
+   "answer": "yes",
+   "quote": "Regular periods.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient's age is not given.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "Dysuria, smelly urine, blood in the urine and lower abdominal pain are typical of acute cystitis.",
+   "answer": "yes",
+   "quote": "Pain on passing urine with a very unpleasant smell for 6 days.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Pregnancy status is unknown and the answer about lower back pain was unclear, so complicating risk factors cannot be ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "French health insurance is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Signed consent for the study is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "The medical history is stated to be complete with only IBS listed, so a urinary tract anomaly is covered.",
+   "answer": "general_no",
+   "quote": "PMH:** IBS. Nil else, no previous surgery.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "Regular periods are noted, but no pregnancy test was done, so pregnancy is not certainly ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "No previous similar symptoms are reported.",
+   "answer": "no",
+   "quote": "No previous similar symptoms.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "The medical history is stated to be complete with only IBS listed.",
+   "answer": "general_no",
+   "quote": "IBS. Nil else",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "Immunosuppression is not mentioned, and the medication list is not stated to be complete, so drug-related immunosuppression is not covered.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "The medical history is stated to be complete with only IBS listed.",
+   "answer": "general_no",
+   "quote": "IBS. Nil else",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "No fever is reported.",
+   "answer": "no",
+   "quote": "No fever.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "Loin pain is denied, but the answer about lower back pain was unclear.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "The medical history is stated to be complete with only IBS listed.",
+   "answer": "general_no",
+   "quote": "IBS. Nil else",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Study consent and previous participation are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

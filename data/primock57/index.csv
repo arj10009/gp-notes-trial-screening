@@ -1,0 +1,58 @@
+consult_id,n_turns,presenting_complaint,highlights
+day1_consultation01,85,I've been having really bad diarrhea for the last 3 days,"['3/7 hx of diarrhea', 'LLQ pain', 'Fever', 'gastroenteritis', 'Conservative management']"
+day1_consultation02,85,"I have sore, red skin","['4/7 hx of dry itchy skin', 'Eczema', 'Asthma', 'Steroid cream', 'Emmolients']"
+day1_consultation03,107,I have terrible headache,"['Headache', 'Throbbing', 'visual aura', 'photophobia', 'microgynon', 'migraine']"
+day1_consultation04,98,"I don't feel well, I have a cough and runny nose","['sore throat', 'fatigue', 'myalgia', 'cough', 'viral URTI/influenza']"
+day1_consultation05,83,Lower abdominal pain,"['abdo pain/suprapubic pain', 'burning', 'Feeling hot and sweaty', 'UTI', 'Abx']"
+day1_consultation06,122,hard to breathe,"['2/5 hx of SOB', 'No chest pain/palpitations', 'cough', 'ankle odema bilaterally', 'Heart failure', 'exacerbation of heart failure']"
+day1_consultation07,121,I have a cough and cold,"['cough', 'SOB', 'Sore throat and blocked ears', 'myalgia', 'viral URTI/? LRTI']"
+day1_consultation08,98,"I have dry, itchy skin","['3/7 hx of dry itchy skin', 'Lactose intolerance', 'Father - asthma', 'Mother - hayfever', 'dermatitis']"
+day1_consultation09,85,It hurts when I pee,"['dysuria', 'suprapubic pain', 'haematuria', 'IBS', 'UTI/cystitis']"
+day1_consultation10,98,It hurts when I pee,"['dysuria', 'frequency', 'suprapubic pain', 'IBS', 'UTI']"
+day1_consultation11,104,pouring diarrhoea from my bottom,"['diarrhea', 'crampy abdo pain', 'vomited', 'feverish', 'hot/cold', 'father - colon Ca', 'gastroenteritis']"
+day1_consultation12,88,I've been having really bad diarrhoea for the last 3 days,"['vomiting', 'diarrhea', 'No fever/temp', 'gastroenteritis']"
+day1_consultation13,109,I've had a blinding headache for a few days,"['headache', 'Visual aura', 'photophobia', 'nauseous', 'mother and sister - migraines', 'migraines']"
+day1_consultation14,95,I have a cough and cold,"['cough', 'runny nose', 'myalgia', 'Type 2 diabetes', 'viral URTI']"
+day1_consultation15,100,"I have sore, cracked skin on my hands","['sore and cracked skin', 'itchy', 'cleaner', 'Type 2 diabetes', 'contact dermatitis']"
+day2_consultation01,50,I don't hear as well as I used to,"['difficulty hearing', 'tinnitus', 'need to exclude impacted wax', 'examine ear']"
+day2_consultation02,82,I have a strange swelling on my elbow,"['elbow swelling', 'No trauma', 'allergic to peanuts', 'looks well', 'possible bursitis', 'for NSAIDs', 'bloods']"
+day2_consultation03,82,I can't hear very well and my face is a bit numb,"['difficulty hearing', 'facial numbness', 'tinnitus', 'latex allergy', 'no facial assymetry']"
+day2_consultation04,97,I feel breathless,['']
+day2_consultation05,101,My asthma is not responding to my inhalers,['']
+day2_consultation06,88,I’m having difficulty breathing,"['bee/wasp bite', 'No PMHx of anaphylaxis', 'anxiety in past', 'no airways compromise', 'localized inflammatory reaction', 'for OTC antihistamines']"
+day2_consultation07,98,I'm having chest discomfort,"['chest pain', 'chronic smoker', 'FH of IHD', 'Hypertension', 'overweight', 'allergy to aspirin', 'haemodynamically stable', 'acute cardiac event', 'LAS blue light called']"
+day2_consultation08,109,I've been feeling very hot and sweaty for the past week,"['fever', 'sweatiness', 'muscle aches', 'nausea', 'fatigue', 'night sweats', 'Recent foreign travel', 'cerazette', 'Nil allergies', 'hayfever', 'nurse', 'non smoker', 'PUO', 'need to exclude malaria']"
+day2_consultation09,77,I can't move my left arm,"['Difficulty moving left arm', 'Tingling present on left side of face', 'Difficulty swallowing water', ""Speech seems ‘harder' or ‘slow'"", '? CVA', 'LAS called']"
+day2_consultation10,114,I've got a really bad headache,"['headache', 'left side head', 'Some sensitivity to bright lights', 'anxiety', 'on sertraline', 'tension type headache', 'ibuprofen']"
+day3_consultation01,73,lips swelling after eating a sandwich,"['lip swelling', 'asthma', 'peanut allergy', 'anaphylactic reaction']"
+day3_consultation02,64,feeling hot and having severe headache,"['headache', 'mosquito bites', 'No allergies']"
+day3_consultation03,111,I don't have much appetite or energy lately,"['loss of appetite', 'breathlessness', 'weight loss in the past 6 months about a stone', 'underactive thyroid']"
+day3_consultation04,80,my chest feels very tight,"['breathlessness', 'asthma', 'eczema', 'peak flow reading is 380']"
+day3_consultation05,64,I've been feeling dizzy,"['dizziness', 'premature ovarian failure', 'HRT', 'labrynthitis']"
+day3_consultation06,40,I'm having difficulty breathing,"['Eczema', 'Allergic to penicillin', 'Hives', 'anaphylactic reaction']"
+day3_consultation07,78,I have sore red skin,"['asthma', 'eczema', 'FH Hypothyroidism', 'No allergies']"
+day3_consultation08,58,I have a cough and a cold,"['Sugar levels and BP normal today', 'Upper respiratory tract infection']"
+day3_consultation09,92,I have pain in my jaw,"['Dad - hypothyroidism', 'MOM- diabetes high cholesterol and high BP', 'r/o MS']"
+day3_consultation10,94,I have really bad diarrhea,"['Diarrhoea', 'PMH : asthma', 'Dad died of bowel cancer 10 years HTN', 'Gastroenteritis']"
+day4_consultation01,102,I'm having chest discomfort,['']
+day4_consultation02,134,I'm feeling hot and have severe headaches,['']
+day4_consultation03,98,I'm feeling short of breath,['']
+day4_consultation04,80,I'm wheezy,['']
+day4_consultation05,80,I've had bad diarrhea for 3 days,['']
+day4_consultation06,102,my chest hurts and it's been hard to breathe,['']
+day4_consultation07,80,I have a cold,['']
+day4_consultation08,109,"lately, I haven't had much appetite or energy",['']
+day4_consultation09,96,I have pain in my jaw,['']
+day4_consultation10,102,I have really bad diarrhea,['']
+day5_consultation01,98,I have a headache,"['Left sided headache', 'Intermittent', 'Non positional', ""Doesn't feel feverish"", 'No tingling/numbness/weakness/rash', 'Worse with light but vision not altered']"
+day5_consultation02,113,It hurts when I pee,"['dysuria', 'Strong odour', 'No back/loin pain', 'Not feverish']"
+day5_consultation03,95,I'm feeling very anxious,"['Anxiety symptoms', 'insomnia', 'Associated palpitations', 'Low mood most of the time but denies any suicidal ideation', 'Work related anxiety']"
+day5_consultation04,107,Lower stomach pain,"['Periumbilical pain', 'light PV bleeding', 'difficulty PUing', 'LMP 2 weeks ago']"
+day5_consultation05,101,My tummy hurts,"['lower abdominal pain', 'blood in the urine', 'temp - 37', 'No back pain', 'thirsty']"
+day5_consultation06,100,Diarrhoea,"['3/7 hx diarrhoea', 'No blood in stool', 'Vomiting', 'Still PUing ok', 'Last 1 hr ago']"
+day5_consultation07,102,Cough and a cold,"['No sputum/haemoptysis', 'No SOB/inspiratory pain/wheeze', 'T2 DM', 'Non smoker']"
+day5_consultation08,134,I'm wheezy,"['Wheeze', 'No fever', 'Not coughing up sputum', ""Sometimes can't complete sentences but no SOB at rest"", 'Stopped medication 3-4 years ago but sometimes takes salbutamol still every few weeks']"
+day5_consultation09,95,Tired all the time,"['Tired', 'Did lots of walking in shorts in Yosemite', 'red circular rash', 'fever', 'sore throat', 'Aching shoulder/legs/back']"
+day5_consultation10,109,I have a blinding headache,"['Starts on waking up', 'Over right eye', 'Seeing lights in front of eyes', 'Worse in the light', 'No rash', 'No fever', 'Not woken up in the night']"
+day5_consultation11,91,I have a pouring diarrhea,"['Training for marathon', 'puffiness of knee after exercise', 'No giving way/locking', 'FROM', 'tingling R side forefoot', 'If persistent swelling/heat/redness/locking to see Dr asap']"
+day5_consultation12,89,Headache,['']

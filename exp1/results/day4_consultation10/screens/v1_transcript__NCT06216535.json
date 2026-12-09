@@ -1,0 +1,107 @@
+{
+ "consult_id": "day4_consultation10",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "She was born 23 July 1995, so she is 31 at today's date (2026), which is between 18 and 75.",
+   "answer": "yes",
+   "quote": "Twenty third of July, nineteen ninety five.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is not mentioned, and she says she has no other medical problems.",
+   "answer": "general_no",
+   "quote": "No, not that I'm aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "No inhaler is mentioned, and she says she takes no medications apart from her contraceptive implant.",
+   "answer": "general_no",
+   "quote": "no, no medications",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "Asthma attacks and oral steroids are not mentioned, and she reports no other medical problems and no medications.",
+   "answer": "general_no",
+   "quote": "no, no medications",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic is mentioned, and she says she takes no medications apart from her implant.",
+   "answer": "general_no",
+   "quote": "no, no medications",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Substance use disorder is not mentioned, and she says she has no other medical problems.",
+   "answer": "general_no",
+   "quote": "No, not that I'm aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "When asked if she smokes, she says no.",
+   "answer": "no",
+   "quote": "Or something. No.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "She does not smoke now, but the document does not say whether she smoked in the past.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, and she says she has no other medical problems.",
+   "answer": "general_no",
+   "quote": "No, not that I'm aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "None of these conditions are mentioned, and she says she has no other medical problems.",
+   "answer": "general_no",
+   "quote": "No, not that I'm aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "No antidepressant is mentioned, and she says she takes no medications apart from her implant.",
+   "answer": "general_no",
+   "quote": "no, no medications",
+   "quote_found": true
+  }
+ ]
+}

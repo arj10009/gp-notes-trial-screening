@@ -1,0 +1,107 @@
+{
+ "consult_id": "day3_consultation04",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "The patient was born in November 1996, which makes them an adult well within 18 to 75 at any plausible date for this consultation.",
+   "answer": "yes",
+   "quote": "Fourteenth November nineteen ninety six.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is described as under control, and its severity is not classified.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "The patient uses Clenil, an inhaled steroid, at three puffs twice a day, but the strength per puff is not given, so the dose level can't be worked out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "The patient says they have never had oral steroids, so they cannot have had steroid-treated exacerbations.",
+   "answer": "no",
+   "quote": "have you ever had oral steroids in the past?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "The patient gives what they call the complete list of their medicines, and it includes no biologic.",
+   "answer": "general_no",
+   "quote": "I think, in totality, I'm Salbutamol, Flanel Bactroban and Hydrocortisone",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Substance use is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "Tobacco use is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "Smoking history is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, and there is no general statement covering past medical history.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "Psychiatric conditions are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "The patient gives what they call the complete list of their medicines, and it includes no antidepressant.",
+   "answer": "general_no",
+   "quote": "I think, in totality, I'm Salbutamol, Flanel Bactroban and Hydrocortisone",
+   "quote_found": true
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "consult_id": "day5_consultation01",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "Born 20/04/1990, the patient is 36, which is within 18 to 75.",
+   "answer": "yes",
+   "quote": "the twentieth, of the fourth, nineteen ninety",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is not mentioned, but the patient reports no significant medical problems.",
+   "answer": "general_no",
+   "quote": "no, not recently, nothing",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "Inhalers are not mentioned, but the only medication taken is contraception.",
+   "answer": "general_no",
+   "quote": "no, just contraception",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "Exacerbations are not mentioned, but the patient reports no recent medical problems or hospital admissions.",
+   "answer": "general_no",
+   "quote": "no, not recently, nothing",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "Biologics are not mentioned, but the only medication taken is contraception.",
+   "answer": "general_no",
+   "quote": "no, just contraception",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "The patient denies other drug use and drinks moderately, but this does not fully rule out a substance use disorder.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient says they do not smoke.",
+   "answer": "no",
+   "quote": "And do you smoke? Patient: No.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "The document only covers current smoking, so past smoking history is unknown.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, but the patient reports no significant medical problems.",
+   "answer": "general_no",
+   "quote": "no, not recently, nothing",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "These conditions are not mentioned, but the patient reports no significant medical problems.",
+   "answer": "general_no",
+   "quote": "no, not recently, nothing",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "Antidepressants are not mentioned, but the only medication taken is contraception.",
+   "answer": "general_no",
+   "quote": "no, just contraception",
+   "quote_found": true
+  }
+ ]
+}

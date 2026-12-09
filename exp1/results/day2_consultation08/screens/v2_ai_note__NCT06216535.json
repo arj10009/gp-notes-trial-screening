@@ -1,0 +1,107 @@
+{
+ "consult_id": "day2_consultation08",
+ "version": "v2_ai_note",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "The note doesn't give the patient's age or date of birth.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma isn't mentioned, and the past history says there are no other major illnesses.",
+   "answer": "general_no",
+   "quote": "No other major illnesses.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "The drug list has no inhaler but isn't stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "Exacerbations aren't mentioned, and the past history says there are no other major illnesses, which covers asthma.",
+   "answer": "general_no",
+   "quote": "No other major illnesses.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic is listed, but the drug list isn't stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Only moderate alcohol intake is recorded; a substance use disorder isn't addressed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient is recorded as a non-smoker.",
+   "answer": "no",
+   "quote": "Non-smoker.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "'Non-smoker' doesn't rule out past smoking, so lifetime pack-years can't be known.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "The patient takes Seroxat, but the reason isn't given; it could be for anxiety, for example.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "None of these is mentioned, and the past history says there are no other major illnesses.",
+   "answer": "general_no",
+   "quote": "No other major illnesses.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "Seroxat (paroxetine) is an SSRI antidepressant.",
+   "answer": "yes",
+   "quote": "Seroxat.",
+   "quote_found": true
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "consult_id": "day5_consultation08",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "Born 22 December 1990, so the patient is 35 today, which is within 18 to 75.",
+   "answer": "yes",
+   "quote": "twenty second of december, nineteen ninety",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "The patient has asthma, but its severity is not classified, and salbutamol use only every few weeks does not establish moderate-to-severe persistent asthma.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "The only medicine named is salbutamol, which is not a steroid inhaler, and the patient says they take nothing else.",
+   "answer": "general_no",
+   "quote": "No, nothing else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "The document does not mention courses of oral steroids or how many exacerbations happened in the past year.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic is mentioned, and the patient says they take no medications besides salbutamol.",
+   "answer": "general_no",
+   "quote": "No, nothing else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Only light alcohol use is described, and substance use disorder is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient says they do not smoke.",
+   "answer": "no",
+   "quote": "No, I don't smoke.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "The patient does not smoke now, but past smoking is not covered, so pack-years cannot be known.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, and the list of medical problems is not said to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "These conditions are not mentioned, and the list of medical problems is not said to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "No antidepressant is mentioned, and the patient says they take no other medications.",
+   "answer": "general_no",
+   "quote": "No, nothing else.",
+   "quote_found": true
+  }
+ ]
+}

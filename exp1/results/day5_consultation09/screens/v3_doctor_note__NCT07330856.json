@@ -1,0 +1,260 @@
+{
+ "consult_id": "day5_consultation09",
+ "version": "v3_doctor_note",
+ "nct_id": "NCT07330856",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07330856-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "Age is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-02",
+   "kind": "inclusion",
+   "check": "Has an acute dry or productive cough for less than 3 weeks?",
+   "reason": "The respiratory review says there is no cough.",
+   "answer": "no",
+   "quote": "No cough/sputum/CP/SOB.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-03",
+   "kind": "inclusion",
+   "check": "Cough is linked to a viral rhinitis, rhinopharyngitis, pharyngitis or tonsillitis?",
+   "reason": "There is no cough, so it cannot be linked to a viral upper respiratory infection.",
+   "answer": "no",
+   "quote": "No cough/sputum/CP/SOB.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-04",
+   "kind": "exclusion",
+   "check": "Has a McIsaac score of 2 or more without a negative rapid strep test?",
+   "reason": "No McIsaac score or strep test is recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-05",
+   "kind": "exclusion",
+   "check": "Is a woman of childbearing potential who is not using effective contraception?",
+   "reason": "The patient takes Mercilon, which is a contraceptive pill.",
+   "answer": "no",
+   "quote": "DH: Mercilon.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-06",
+   "kind": "inclusion",
+   "check": "Able to cooperate with and understand the trial requirements?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-07",
+   "kind": "inclusion",
+   "check": "Accepts registration in the SI-RIPH database?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-08",
+   "kind": "inclusion",
+   "check": "Gives written informed consent?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-09",
+   "kind": "inclusion",
+   "check": "Covered by French national health insurance?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-10",
+   "kind": "exclusion",
+   "check": "Allergic to any component of the investigational products?",
+   "reason": "Allergies to the investigational products are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-11",
+   "kind": "exclusion",
+   "check": "Has a severe, poorly tolerated cough?",
+   "reason": "There is no cough at all.",
+   "answer": "no",
+   "quote": "No cough/sputum/CP/SOB.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-12",
+   "kind": "exclusion",
+   "check": "Has a complicated infection (bacterial sinusitis, otitis media, acute bronchitis or pneumonia)?",
+   "reason": "None of these infections are clearly ruled in or out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-13",
+   "kind": "exclusion",
+   "check": "Has chronic or allergic rhinosinusitis?",
+   "reason": "Hay fever is allergic rhinitis, but rhinosinusitis is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-14",
+   "kind": "exclusion",
+   "check": "Has bacterial tonsillitis or pharyngitis?",
+   "reason": "There is no current sore throat, but bacterial tonsillitis or pharyngitis is not explicitly addressed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-15",
+   "kind": "exclusion",
+   "check": "Positive influenza or COVID-19 antigen test needing treatment?",
+   "reason": "No influenza or COVID-19 tests are recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-16",
+   "kind": "exclusion",
+   "check": "Currently using antitussives?",
+   "reason": "The medication list does not include antitussives and is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-17",
+   "kind": "exclusion",
+   "check": "Currently using bronchodilators or inhaled corticosteroids?",
+   "reason": "The patient has a twice-daily inhaler (possibly an inhaled steroid) and uses salbutamol, a bronchodilator, though not regularly.",
+   "answer": "yes",
+   "quote": "does not take salbutamol regularly",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-18",
+   "kind": "exclusion",
+   "check": "Taking a cough-inducing medicine such as an ACE inhibitor or ARB?",
+   "reason": "No ACE inhibitor or ARB is listed, but the list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-19",
+   "kind": "exclusion",
+   "check": "Currently taking antibiotics or antivirals?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-20",
+   "kind": "exclusion",
+   "check": "Had ENT surgery in the past 6 months?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-21",
+   "kind": "exclusion",
+   "check": "Has a lung disease such as COPD or asthma?",
+   "reason": "The past medical history includes asthma.",
+   "answer": "yes",
+   "quote": "PMH: Asthma, hayfever",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-22",
+   "kind": "exclusion",
+   "check": "Has an immunodeficiency (patient-declared)?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-23",
+   "kind": "exclusion",
+   "check": "Has gastro-oesophageal reflux disease?",
+   "reason": "No dyspepsia is noted, but GORD itself is not addressed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-24",
+   "kind": "exclusion",
+   "check": "Has abnormal findings on lung auscultation?",
+   "reason": "No lung auscultation findings are recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-25",
+   "kind": "exclusion",
+   "check": "Is pregnant or breastfeeding?",
+   "reason": "Pregnancy and breastfeeding are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-26",
+   "kind": "exclusion",
+   "check": "Is a regular tobacco smoker?",
+   "reason": "The patient is documented as a non-smoker.",
+   "answer": "no",
+   "quote": "Non smoker.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-27",
+   "kind": "exclusion",
+   "check": "In another trial, in an exclusion period, or paid over EUR 6,000 for trials in the past 12 months?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-28",
+   "kind": "exclusion",
+   "check": "Under a legal protection measure (guardianship, trusteeship, detention)?",
+   "reason": "Not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

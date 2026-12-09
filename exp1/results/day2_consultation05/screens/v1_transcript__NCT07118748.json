@@ -1,0 +1,161 @@
+{
+ "consult_id": "day2_consultation05",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The name John and the mention of a wife suggest a man, but no word states the patient's sex directly.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient says he is 32, which is between 18 and 65.",
+   "answer": "yes",
+   "quote": "I am thirty two years old",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "No urinary symptoms are mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "There are many possible risk factors and the document does not cover all of them.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Health insurance is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Signed consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "The patient says he has no other illnesses, which covers a urinary tract anomaly.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "Pregnancy is not mentioned, and no word states the patient's sex directly.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "The patient says he has no other illnesses, which covers recurrent cystitis.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "The patient says he has no other illnesses.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "The patient says he has no other illnesses, which covers conditions that weaken the immune system.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "The patient says he has no other illnesses, which covers blood disorders.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "Fever is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "Back pain is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "The patient says he has no other illnesses, which covers kidney failure.",
+   "answer": "general_no",
+   "quote": "do you have any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Neither refusing consent nor taking part in this study before is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

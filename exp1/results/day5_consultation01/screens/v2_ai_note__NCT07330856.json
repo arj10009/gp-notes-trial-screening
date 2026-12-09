@@ -1,0 +1,260 @@
+{
+ "consult_id": "day5_consultation01",
+ "version": "v2_ai_note",
+ "nct_id": "NCT07330856",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07330856-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "Born 20/04/1990, the patient is 36, which is within 18-65.",
+   "answer": "yes",
+   "quote": "DOB 20/04/1990",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-02",
+   "kind": "inclusion",
+   "check": "Has an acute dry or productive cough for less than 3 weeks?",
+   "reason": "The patient has no cough at present.",
+   "answer": "no",
+   "quote": "no cough currently",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-03",
+   "kind": "inclusion",
+   "check": "Cough is linked to a viral rhinitis, rhinopharyngitis, pharyngitis or tonsillitis?",
+   "reason": "There is no cough, and there were no preceding cold-like symptoms.",
+   "answer": "no",
+   "quote": "no cough currently",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-04",
+   "kind": "exclusion",
+   "check": "Has a McIsaac score of 2 or more without a negative rapid strep test?",
+   "reason": "No McIsaac score or strep test is documented.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-05",
+   "kind": "exclusion",
+   "check": "Is a woman of childbearing potential who is not using effective contraception?",
+   "reason": "The patient uses the combined oral contraceptive pill.",
+   "answer": "no",
+   "quote": "Microgynon (COC), taken for about 6 years",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-06",
+   "kind": "inclusion",
+   "check": "Able to cooperate with and understand the trial requirements?",
+   "reason": "The patient understands and agrees with the plan, which shows they can cooperate.",
+   "answer": "yes",
+   "quote": "Patient understands and agrees with the plan.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-07",
+   "kind": "inclusion",
+   "check": "Accepts registration in the SI-RIPH database?",
+   "reason": "Registration in the database is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-08",
+   "kind": "inclusion",
+   "check": "Gives written informed consent?",
+   "reason": "Written consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-09",
+   "kind": "inclusion",
+   "check": "Covered by French national health insurance?",
+   "reason": "Insurance status is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-10",
+   "kind": "exclusion",
+   "check": "Allergic to any component of the investigational products?",
+   "reason": "The only listed allergy is aspirin, and the components of the investigational products are unknown.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-11",
+   "kind": "exclusion",
+   "check": "Has a severe, poorly tolerated cough?",
+   "reason": "The patient has no cough.",
+   "answer": "no",
+   "quote": "no cough currently",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-12",
+   "kind": "exclusion",
+   "check": "Has a complicated infection (bacterial sinusitis, otitis media, acute bronchitis or pneumonia)?",
+   "reason": "The current infections listed are not fully covered by the document.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-13",
+   "kind": "exclusion",
+   "check": "Has chronic or allergic rhinosinusitis?",
+   "reason": "No rhinosinusitis is mentioned, and the PMH is stated as nil significant.",
+   "answer": "general_no",
+   "quote": "PMH:** Nil significant",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-14",
+   "kind": "exclusion",
+   "check": "Has bacterial tonsillitis or pharyngitis?",
+   "reason": "Tonsillitis or pharyngitis is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-15",
+   "kind": "exclusion",
+   "check": "Positive influenza or COVID-19 antigen test needing treatment?",
+   "reason": "No antigen tests are mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-16",
+   "kind": "exclusion",
+   "check": "Currently using antitussives?",
+   "reason": "The drug history is not stated to be complete, and antitussives are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-17",
+   "kind": "exclusion",
+   "check": "Currently using bronchodilators or inhaled corticosteroids?",
+   "reason": "Inhalers are not mentioned, and the drug list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-18",
+   "kind": "exclusion",
+   "check": "Taking a cough-inducing medicine such as an ACE inhibitor or ARB?",
+   "reason": "ACE inhibitors and ARBs are not mentioned, and the drug list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-19",
+   "kind": "exclusion",
+   "check": "Currently taking antibiotics or antivirals?",
+   "reason": "Antibiotics and antivirals are not mentioned, and the drug list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-20",
+   "kind": "exclusion",
+   "check": "Had ENT surgery in the past 6 months?",
+   "reason": "The patient has had no operations.",
+   "answer": "no",
+   "quote": "No hospital admissions or operations.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-21",
+   "kind": "exclusion",
+   "check": "Has a lung disease such as COPD or asthma?",
+   "reason": "Lung disease is not mentioned, and the PMH is stated as nil significant.",
+   "answer": "general_no",
+   "quote": "PMH:** Nil significant",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-22",
+   "kind": "exclusion",
+   "check": "Has an immunodeficiency (patient-declared)?",
+   "reason": "Immunodeficiency is not mentioned, and the PMH is stated as nil significant.",
+   "answer": "general_no",
+   "quote": "PMH:** Nil significant",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-23",
+   "kind": "exclusion",
+   "check": "Has gastro-oesophageal reflux disease?",
+   "reason": "GORD is not mentioned, and the PMH is stated as nil significant.",
+   "answer": "general_no",
+   "quote": "PMH:** Nil significant",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-24",
+   "kind": "exclusion",
+   "check": "Has abnormal findings on lung auscultation?",
+   "reason": "This was a telephone consultation, so no auscultation was done.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-25",
+   "kind": "exclusion",
+   "check": "Is pregnant or breastfeeding?",
+   "reason": "Pregnancy is unlikely given the COC and recent LMP but is not certain, and breastfeeding is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-26",
+   "kind": "exclusion",
+   "check": "Is a regular tobacco smoker?",
+   "reason": "The patient is a non-smoker.",
+   "answer": "no",
+   "quote": "Non-smoker.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07330856-27",
+   "kind": "exclusion",
+   "check": "In another trial, in an exclusion period, or paid over EUR 6,000 for trials in the past 12 months?",
+   "reason": "Trial participation is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07330856-28",
+   "kind": "exclusion",
+   "check": "Under a legal protection measure (guardianship, trusteeship, detention)?",
+   "reason": "Legal protection status is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "consult_id": "day4_consultation08",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The doctor asks about morning erections, so the patient is male and not a woman.",
+   "answer": "no",
+   "quote": "Do you tend to, to have morning erections",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "Born in August 1982, the patient is 44, which is within 18 to 65.",
+   "answer": "yes",
+   "quote": "my date of birth is the eighth of August, nineteen eighty two",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "No urinary symptoms are mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Risk factors for a complicated urinary infection are not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Insurance coverage is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Only verbal agreement to the consultation is recorded, not signed consent for the trial.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "Urinary tract anomalies are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "The patient is male (morning erections are discussed), so pregnancy is impossible.",
+   "answer": "no",
+   "quote": "Do you tend to, to have morning erections",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "Past cystitis episodes are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Cancer is not mentioned, and the past medical history is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "Immune status is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "No blood disorder is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "Fever is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "Back pain is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "Kidney function is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Trial consent and previous participation are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

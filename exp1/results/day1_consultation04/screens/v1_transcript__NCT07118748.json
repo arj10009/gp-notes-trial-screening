@@ -1,0 +1,161 @@
+{
+ "consult_id": "day1_consultation04",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The doctor calls the patient \"sir\", so he is a man.",
+   "answer": "no",
+   "quote": "how can I help you this morning, sir?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient's age is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "He says he is passing urine fine, and his illness is respiratory, not cystitis.",
+   "answer": "no",
+   "quote": "You're passing urine OK?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Risk factors for a complicated urinary infection are not specifically discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Health insurance is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Consent for the study is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "Asked about other medical problems, he says he is not being treated for anything, which covers urinary tract anomalies.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "The patient is a man, so he cannot be pregnant.",
+   "answer": "no",
+   "quote": "how can I help you this morning, sir?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "Past episodes of cystitis are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Asked about other medical problems, he says he is not being treated for anything, which covers cancer.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "He says he takes nothing and has no other medical problems, which covers immunosuppression.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "Asked about other medical problems, he says he is not being treated for anything, which covers blood disorders.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "He had a fever at first, but the doctor says it has now settled.",
+   "answer": "no",
+   "quote": "Had initial fever, but now settled.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "Back pain is not specifically mentioned; he reports only general muscle aches.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "Asked about other medical problems, he says he is not being treated for anything, which covers renal failure.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Refusing consent or taking part in this study before is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

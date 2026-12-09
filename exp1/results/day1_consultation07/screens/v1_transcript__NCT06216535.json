@@ -1,0 +1,107 @@
+{
+ "consult_id": "day1_consultation07",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "He says he is 50, which is between 18 and 75.",
+   "answer": "yes",
+   "quote": "I'm fifty years old now",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is not mentioned, and the medical history he gave is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "He says his regular medicines are only metformin and lisinopril, so he is not on an inhaled corticosteroid.",
+   "answer": "general_no",
+   "quote": "just, just, just those two",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "The document does not mention exacerbations or oral steroid courses.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "He says his regular medicines are only metformin and lisinopril, so he is not on a biologic.",
+   "answer": "general_no",
+   "quote": "just, just, just those two",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "He drinks about nine pints a week, but no substance use disorder is diagnosed or described.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "He still smokes now and again while cutting down, and also uses a vape.",
+   "answer": "yes",
+   "quote": "a wee, every now and again, but I'm, I, I am trying to cut that down",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "He gives no amount or length of smoking, so pack-years cannot be worked out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, and the medical history he gave is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "None of these conditions are mentioned, and the medical history he gave is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "He says his regular medicines are only metformin and lisinopril, so he is not taking an antidepressant.",
+   "answer": "general_no",
+   "quote": "just, just, just those two",
+   "quote_found": true
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "consult_id": "day4_consultation07",
+ "version": "v1_transcript",
+ "nct_id": "NCT06453512",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06453512-01",
+   "kind": "inclusion",
+   "check": "Has atopic eczema (personal history of atopy, with or without family history)?",
+   "reason": "Eczema isn't mentioned, but the patient says they have no past medical history, which covers it.",
+   "answer": "general_no",
+   "quote": "no , past medical history, no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06453512-02",
+   "kind": "inclusion",
+   "check": "Baseline SCORAD score of at least 15?",
+   "reason": "No SCORAD score is recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-03",
+   "kind": "inclusion",
+   "check": "Can read and understand the information sheet and sign consent?",
+   "reason": "Nothing is said about reading the information sheet or signing consent.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-04",
+   "kind": "inclusion",
+   "check": "Manages eczema with regular, ongoing leave-on emollient(s)?",
+   "reason": "Emollients aren't mentioned, but the patient says they take no medications at present.",
+   "answer": "general_no",
+   "quote": "Uh. No, no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06453512-05",
+   "kind": "exclusion",
+   "check": "Is currently using systemic or topical antibiotics?",
+   "reason": "Antibiotics aren't mentioned, but the patient says they take no medications at present.",
+   "answer": "general_no",
+   "quote": "Uh. No, no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06453512-06",
+   "kind": "exclusion",
+   "check": "Is currently using Doublebase Once?",
+   "reason": "Doublebase Once isn't mentioned, but the patient says they take no medications at present.",
+   "answer": "general_no",
+   "quote": "Uh. No, no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06453512-07",
+   "kind": "inclusion",
+   "check": "Willing to use Doublebase Once daily as the only leave-on emollient for 4 weeks?",
+   "reason": "Nothing is said about willingness to use Doublebase Once.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-08",
+   "kind": "inclusion",
+   "check": "Willing to keep their usual cleansing routine (or use Doublebase Once as soap substitute)?",
+   "reason": "The patient's cleansing routine isn't discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-09",
+   "kind": "exclusion",
+   "check": "Used systemic or topical antibiotics, or Doublebase Once, for eczema in the past month?",
+   "reason": "The 'no medications' answer covers only current use, not the past month.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-10",
+   "kind": "exclusion",
+   "check": "Known intolerance or skin sensitivity to Doublebase Once ingredients or similar products?",
+   "reason": "Only drug and peanut allergies are discussed; skin sensitivity or intolerance to emollient ingredients isn't covered.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-11",
+   "kind": "exclusion",
+   "check": "In another research study now or in the past 30 days?",
+   "reason": "Taking part in research isn't mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-12",
+   "kind": "exclusion",
+   "check": "Would have difficulty completing an English-only questionnaire?",
+   "reason": "The consultation is in English, but nothing says whether they could complete a written questionnaire.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-13",
+   "kind": "exclusion",
+   "check": "Employee (or immediate family of an employee) of the sponsor or investigators?",
+   "reason": "Employment by the sponsor or investigators isn't mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-14",
+   "kind": "exclusion",
+   "check": "Has a medical condition the investigator thinks would affect participation?",
+   "reason": "The investigator's view on whether any condition would affect participation is unknown.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

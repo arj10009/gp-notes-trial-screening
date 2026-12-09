@@ -1,0 +1,161 @@
+{
+ "consult_id": "day4_consultation07",
+ "version": "v2_ai_note",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The document refers to the patient as 'he', so the patient is male.",
+   "answer": "no",
+   "quote": "No weight loss that he is aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The stated date of birth (2016) conflicts with being off work and moving to the UK 12 years ago, and no consultation date is given, so the age is uncertain.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "The patient has throat and chest symptoms, and urinary symptoms are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Under French cystitis guidelines, male sex is a risk factor for a complicated urinary infection, and the patient is male.",
+   "answer": "yes",
+   "quote": "No weight loss that he is aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "The patient lives in the UK and French health insurance is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "The patient consented to the remote consultation, not to this study.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "The past medical history is nil, which covers a urinary tract anomaly.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "The patient is male, so he cannot be pregnant.",
+   "answer": "no",
+   "quote": "No weight loss that he is aware of.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "The past medical history is nil, which covers repeated cystitis.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "The past medical history is nil, and the patient was reassured about his lung cancer worries.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "The past medical history is nil, which covers immunosuppression.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "The past medical history is nil, which covers a blood disorder.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "The patient felt feverish at first, but this has now gone.",
+   "answer": "no",
+   "quote": "Feverish for the first ~3 days, now resolved.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "Back pain is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "The past medical history is nil, which covers severe renal failure.",
+   "answer": "general_no",
+   "quote": "**PMH:** Nil.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Study consent and previous participation are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

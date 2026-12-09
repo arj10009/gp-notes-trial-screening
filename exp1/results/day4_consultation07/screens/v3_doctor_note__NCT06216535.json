@@ -1,0 +1,107 @@
+{
+ "consult_id": "day4_consultation07",
+ "version": "v3_doctor_note",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "The document does not state the patient's age.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "The document says the patient does not have asthma.",
+   "answer": "no",
+   "quote": "No Asthma",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "No inhaler is mentioned, and the note says there is no significant drug history.",
+   "answer": "general_no",
+   "quote": "No Sig drug history",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "The patient has no asthma, so they cannot have had asthma exacerbations needing oral steroids.",
+   "answer": "no",
+   "quote": "No Asthma",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "The patient has no asthma, so they are not on a biologic for asthma.",
+   "answer": "no",
+   "quote": "No Asthma",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Substance use disorder is not mentioned, and the note says there is no significant past medical history.",
+   "answer": "general_no",
+   "quote": "No sig PHMx.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient is recorded as a non-smoker.",
+   "answer": "no",
+   "quote": "Non smoker.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "'Non smoker' describes current status only and does not rule out past smoking or pack-years.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, and the note says there is no significant past medical history.",
+   "answer": "general_no",
+   "quote": "No sig PHMx.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "None of these conditions is mentioned, and the note says there is no significant past medical history.",
+   "answer": "general_no",
+   "quote": "No sig PHMx.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "No antidepressant is mentioned, and the note says there is no significant drug history.",
+   "answer": "general_no",
+   "quote": "No Sig drug history",
+   "quote_found": true
+  }
+ ]
+}

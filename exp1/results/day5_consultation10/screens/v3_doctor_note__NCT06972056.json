@@ -1,0 +1,260 @@
+{
+ "consult_id": "day5_consultation10",
+ "version": "v3_doctor_note",
+ "nct_id": "NCT06972056",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06972056-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 70?",
+   "reason": "The document does not give the patient's age.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-02",
+   "kind": "inclusion",
+   "check": "Has migraine (with or without aura, or chronic migraine) meeting ICHD-3 criteria?",
+   "reason": "Migraine is only called 'likely', and other causes still need to be ruled out, so ICHD-3 criteria are not confirmed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-03",
+   "kind": "inclusion",
+   "check": "Migraine began before age 50?",
+   "reason": "The patient's age is not stated, so onset before 50 cannot be confirmed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-04",
+   "kind": "inclusion",
+   "check": "Has had migraine for at least 12 months?",
+   "reason": "The suspected migraine has lasted only 3 days, and earlier headaches were described as generalised and not bad.",
+   "answer": "no",
+   "quote": "3/7 hx headache",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-05",
+   "kind": "inclusion",
+   "check": "Reports at least 4 moderate-to-severe headache days per month?",
+   "reason": "Monthly headache-day frequency is not reported.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-06",
+   "kind": "inclusion",
+   "check": "Headache frequency confirmed by a 4-week pre-randomisation diary?",
+   "reason": "No headache diary is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-07",
+   "kind": "exclusion",
+   "check": "Is unwilling to keep their migraine preventive treatment unchanged for 16 weeks of a study?",
+   "reason": "Willingness to keep treatment unchanged is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-08",
+   "kind": "exclusion",
+   "check": "Is pregnant or breastfeeding?",
+   "reason": "The patient takes the combined pill, but pregnancy and breastfeeding status are not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-09",
+   "kind": "exclusion",
+   "check": "Is unwilling to use effective contraception during the study?",
+   "reason": "She currently takes Mercilon, but willingness to use contraception during a study is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-10",
+   "kind": "inclusion",
+   "check": "Willing and able to give informed consent?",
+   "reason": "Consent is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-11",
+   "kind": "inclusion",
+   "check": "Willing and able to complete all research visits?",
+   "reason": "Ability to attend research visits is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-12",
+   "kind": "exclusion",
+   "check": "Has a contraindication to atogepant, propranolol or topiramate (e.g. asthma, kidney stones, glaucoma)?",
+   "reason": "Past medical history is nil, which covers conditions such as asthma, kidney stones and glaucoma.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-13",
+   "kind": "exclusion",
+   "check": "Currently or previously took atogepant, propranolol or topiramate (beyond occasional as-needed propranolol)?",
+   "reason": "The drug history lists only Mercilon and is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-14",
+   "kind": "exclusion",
+   "check": "Unwilling to take atogepant, topiramate or propranolol?",
+   "reason": "Willingness to take these drugs is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-15",
+   "kind": "exclusion",
+   "check": "Currently uses a CGRP-targeting preventive or a beta-blocker?",
+   "reason": "The drug history lists only Mercilon and is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-16",
+   "kind": "exclusion",
+   "check": "Has migraine with brainstem aura?",
+   "reason": "Brainstem aura is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-17",
+   "kind": "exclusion",
+   "check": "Has hemiplegic migraine?",
+   "reason": "Hemiplegic migraine requires motor weakness, and the patient has no weakness.",
+   "answer": "no",
+   "quote": "No tingling/numbness/weakness",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-18",
+   "kind": "exclusion",
+   "check": "Has retinal migraine?",
+   "reason": "Visual symptoms are described, but retinal migraine is neither confirmed nor ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-19",
+   "kind": "exclusion",
+   "check": "Has only migraine aura without headache?",
+   "reason": "The patient has headache, so this is not aura without headache.",
+   "answer": "no",
+   "quote": "3/7 hx headache",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-20",
+   "kind": "exclusion",
+   "check": "Has pure menstrual migraine?",
+   "reason": "Any link between the headaches and menstruation is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-21",
+   "kind": "exclusion",
+   "check": "Has a trigeminal autonomic cephalalgia (e.g. cluster headache)?",
+   "reason": "The current one-sided headache is still being investigated, so cluster headache or another trigeminal autonomic cephalalgia is not ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-22",
+   "kind": "exclusion",
+   "check": "Has a facial neuralgia?",
+   "reason": "The current headache is still being investigated, so a facial neuralgia is not ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-23",
+   "kind": "exclusion",
+   "check": "Has a secondary headache disorder (other than medication overuse headache)?",
+   "reason": "The doctor plans a neurological examination to exclude other causes, so a secondary headache is still possible.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-24",
+   "kind": "exclusion",
+   "check": "Started or changed a migraine preventive in the past 12 weeks?",
+   "reason": "Any recent migraine preventive is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-25",
+   "kind": "exclusion",
+   "check": "Used opioids or butalbital on 5+ days a month for at least 3 months?",
+   "reason": "Opioid and butalbital use is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-26",
+   "kind": "exclusion",
+   "check": "Has current or past epilepsy?",
+   "reason": "Past medical history is nil, which covers epilepsy.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-27",
+   "kind": "exclusion",
+   "check": "Has severe hepatic impairment?",
+   "reason": "Past medical history is nil, which covers liver impairment.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-28",
+   "kind": "exclusion",
+   "check": "Has moderate or worse renal impairment?",
+   "reason": "Past medical history is nil, which covers kidney impairment.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  }
+ ]
+}

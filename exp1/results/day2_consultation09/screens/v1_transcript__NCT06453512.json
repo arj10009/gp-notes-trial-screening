@@ -1,0 +1,134 @@
+{
+ "consult_id": "day2_consultation09",
+ "version": "v1_transcript",
+ "nct_id": "NCT06453512",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06453512-01",
+   "kind": "inclusion",
+   "check": "Has atopic eczema (personal history of atopy, with or without family history)?",
+   "reason": "The patient lists type 2 diabetes and high blood pressure as illnesses but does not say the list is complete, and eczema or atopy is never mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-02",
+   "kind": "inclusion",
+   "check": "Baseline SCORAD score of at least 15?",
+   "reason": "No SCORAD score or eczema assessment is recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-03",
+   "kind": "inclusion",
+   "check": "Can read and understand the information sheet and sign consent?",
+   "reason": "Nothing is said about whether the patient can read the information sheet or give consent.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-04",
+   "kind": "inclusion",
+   "check": "Manages eczema with regular, ongoing leave-on emollient(s)?",
+   "reason": "Emollient use is not mentioned, and the medication list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-05",
+   "kind": "exclusion",
+   "check": "Is currently using systemic or topical antibiotics?",
+   "reason": "The medication list (metformin, losartan, amlodipine) is not stated to be complete, so antibiotic use is unknown.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-06",
+   "kind": "exclusion",
+   "check": "Is currently using Doublebase Once?",
+   "reason": "Doublebase Once is not mentioned, and the medication list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-07",
+   "kind": "inclusion",
+   "check": "Willing to use Doublebase Once daily as the only leave-on emollient for 4 weeks?",
+   "reason": "The patient's willingness to use the study emollient is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-08",
+   "kind": "inclusion",
+   "check": "Willing to keep their usual cleansing routine (or use Doublebase Once as soap substitute)?",
+   "reason": "The patient's cleansing routine is not discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-09",
+   "kind": "exclusion",
+   "check": "Used systemic or topical antibiotics, or Doublebase Once, for eczema in the past month?",
+   "reason": "Recent antibiotic or Doublebase use is not mentioned, and the medication list is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-10",
+   "kind": "exclusion",
+   "check": "Known intolerance or skin sensitivity to Doublebase Once ingredients or similar products?",
+   "reason": "The patient says penicillin is their only drug allergy, which covers drug sensitivities in general without naming Doublebase ingredients.",
+   "answer": "general_no",
+   "quote": "only penicillin, I believe",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06453512-11",
+   "kind": "exclusion",
+   "check": "In another research study now or in the past 30 days?",
+   "reason": "Taking part in research studies is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-12",
+   "kind": "exclusion",
+   "check": "Would have difficulty completing an English-only questionnaire?",
+   "reason": "The patient speaks English, but nothing is said about whether they can read or complete an English questionnaire.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-13",
+   "kind": "exclusion",
+   "check": "Employee (or immediate family of an employee) of the sponsor or investigators?",
+   "reason": "The patient's job or any link to the sponsor is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06453512-14",
+   "kind": "exclusion",
+   "check": "Has a medical condition the investigator thinks would affect participation?",
+   "reason": "The patient has symptoms of a suspected acute stroke and is being sent to hospital as an emergency, which would clearly affect participation.",
+   "answer": "yes",
+   "quote": "symptoms of a stroke",
+   "quote_found": true
+  }
+ ]
+}

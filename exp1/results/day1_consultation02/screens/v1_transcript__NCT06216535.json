@@ -1,0 +1,107 @@
+{
+ "consult_id": "day1_consultation02",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "The patient says he is 31, which is within 18 to 75.",
+   "answer": "yes",
+   "quote": "I'm thirty one",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "The patient says he had asthma in the past but does not have it anymore, so he does not currently have persistent asthma.",
+   "answer": "no",
+   "quote": "I just had asthma in the past. But not anymore.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "The patient takes no regular medications, which covers inhaled corticosteroids.",
+   "answer": "general_no",
+   "quote": "Uh no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "The document does not say whether he had any exacerbations or oral steroid courses in the past year.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "The patient takes no regular medications, which covers asthma biologics.",
+   "answer": "general_no",
+   "quote": "Uh no.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Alcohol use is described as moderate, and the document does not say whether he has a substance use disorder.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient says he does not smoke.",
+   "answer": "no",
+   "quote": "No.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "He does not smoke now, but the document does not say whether he smoked in the past.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "When asked about other medical problems, he says no apart from past asthma, which covers depression.",
+   "answer": "general_no",
+   "quote": "Uh, no. I just had asthma in the past.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "When asked about other medical problems, he says no apart from past asthma, which covers these psychiatric conditions.",
+   "answer": "general_no",
+   "quote": "Uh, no. I just had asthma in the past.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "The patient takes no regular medications, which covers antidepressants.",
+   "answer": "general_no",
+   "quote": "Uh no.",
+   "quote_found": true
+  }
+ ]
+}

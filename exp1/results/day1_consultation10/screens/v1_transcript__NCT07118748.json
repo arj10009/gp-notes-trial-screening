@@ -1,0 +1,161 @@
+{
+ "consult_id": "day1_consultation10",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "She has periods and takes the combined pill, so she is certainly female.",
+   "answer": "yes",
+   "quote": "when was your last period?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "She says she is 19, which is within 18 to 65.",
+   "answer": "yes",
+   "quote": "I'm nineteen years old",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "She has burning when passing urine, is going more often and has lower tummy pain, and the doctor diagnoses cystitis.",
+   "answer": "yes",
+   "quote": "probably just a simple what we'd say a UTI or a cystitis, bladder infection",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Several risk factors are ruled out, but pregnancy is not, so it is not certain she has none.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Health insurance is not mentioned, and she appears to live in the UK.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Study consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "She says she has no medical conditions other than IBS, which covers urinary tract anomalies.",
+   "answer": "general_no",
+   "quote": "No, nope.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "She is on the pill and had a period two weeks ago, but she had unprotected sex and pregnancy was not tested, so it is not certain.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "She says this has not happened before.",
+   "answer": "no",
+   "quote": "it's not happened before",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Cancer is not named, but she has no medical conditions other than IBS.",
+   "answer": "general_no",
+   "quote": "No, nope.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "Immunosuppression is not named, but she has no medical conditions other than IBS.",
+   "answer": "general_no",
+   "quote": "No, nope.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "A blood disorder is not named, but she has no medical conditions other than IBS.",
+   "answer": "general_no",
+   "quote": "No, nope.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "She says she has not had a temperature or fever.",
+   "answer": "no",
+   "quote": "Um no, no not that I've noticed.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "She says the pain does not spread to her back, and the doctor confirms she has no back pain.",
+   "answer": "no",
+   "quote": "you haven't got any other symptoms that, suggest to me that there's anything to worry about, so things like fevers and back pain",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "Renal failure is not named, but she has no medical conditions other than IBS.",
+   "answer": "general_no",
+   "quote": "No, nope.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Refusing consent or taking part in this study before is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

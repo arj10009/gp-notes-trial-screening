@@ -1,0 +1,107 @@
+{
+ "consult_id": "day5_consultation07",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "Her date of birth is 20 February 1958, so she would be about 62–68 at any likely consultation date, which is within 18–75.",
+   "answer": "yes",
+   "quote": "twentieth of February, nineteen fifty eight",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "She says she has no chest problems and lists her only conditions as hypertension and diabetes, which rules out asthma.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "She names metformin and lisinopril but doesn't say that's a complete list, so an inhaled steroid can't be ruled out.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "She has no medical problems other than hypertension and diabetes, so she has no asthma and therefore no asthma attacks.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "She has no medical problems other than hypertension and diabetes, so she is not on an asthma biologic.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "She says her only medical problems are hypertension and diabetes, which covers a substance use disorder.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "Smoking and drinking were asked about together, and her answer seems to be only about alcohol.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "Her smoking history isn't clearly given.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "She says her only medical problems are hypertension and diabetes, which covers depression.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "She says her only medical problems are hypertension and diabetes, which covers these psychiatric conditions.",
+   "answer": "general_no",
+   "quote": "Uh, just the hypertension and the diabetes.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "She names metformin and lisinopril but doesn't clearly say that's a complete list.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

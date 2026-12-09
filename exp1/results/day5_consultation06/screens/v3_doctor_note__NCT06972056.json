@@ -1,0 +1,260 @@
+{
+ "consult_id": "day5_consultation06",
+ "version": "v3_doctor_note",
+ "nct_id": "NCT06972056",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06972056-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 70?",
+   "reason": "Age is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-02",
+   "kind": "inclusion",
+   "check": "Has migraine (with or without aura, or chronic migraine) meeting ICHD-3 criteria?",
+   "reason": "Past medical history is nil, which covers migraine.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-03",
+   "kind": "inclusion",
+   "check": "Migraine began before age 50?",
+   "reason": "No migraine history is recorded, as PMH is nil.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-04",
+   "kind": "inclusion",
+   "check": "Has had migraine for at least 12 months?",
+   "reason": "No migraine history is recorded, as PMH is nil.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-05",
+   "kind": "inclusion",
+   "check": "Reports at least 4 moderate-to-severe headache days per month?",
+   "reason": "PMH nil covers a recurrent headache disorder.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-06",
+   "kind": "inclusion",
+   "check": "Headache frequency confirmed by a 4-week pre-randomisation diary?",
+   "reason": "No headache diary is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-07",
+   "kind": "exclusion",
+   "check": "Is unwilling to keep their migraine preventive treatment unchanged for 16 weeks of a study?",
+   "reason": "Willingness regarding preventive treatment is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-08",
+   "kind": "exclusion",
+   "check": "Is pregnant or breastfeeding?",
+   "reason": "LMP was 2 weeks ago but pregnancy is not confirmed or excluded, and breastfeeding is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-09",
+   "kind": "exclusion",
+   "check": "Is unwilling to use effective contraception during the study?",
+   "reason": "She is not using contraception now, but willingness to use it during a study is not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-10",
+   "kind": "inclusion",
+   "check": "Willing and able to give informed consent?",
+   "reason": "Consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-11",
+   "kind": "inclusion",
+   "check": "Willing and able to complete all research visits?",
+   "reason": "Ability to attend study visits is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-12",
+   "kind": "exclusion",
+   "check": "Has a contraindication to atogepant, propranolol or topiramate (e.g. asthma, kidney stones, glaucoma)?",
+   "reason": "PMH nil covers contraindicating conditions such as asthma, kidney stones and glaucoma.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-13",
+   "kind": "exclusion",
+   "check": "Currently or previously took atogepant, propranolol or topiramate (beyond occasional as-needed propranolol)?",
+   "reason": "The drug history lists only vitamins and is not stated to be complete; past use is unknown.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-14",
+   "kind": "exclusion",
+   "check": "Unwilling to take atogepant, topiramate or propranolol?",
+   "reason": "Willingness to take these drugs is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-15",
+   "kind": "exclusion",
+   "check": "Currently uses a CGRP-targeting preventive or a beta-blocker?",
+   "reason": "The drug history lists only vitamins and is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-16",
+   "kind": "exclusion",
+   "check": "Has migraine with brainstem aura?",
+   "reason": "PMH nil covers this condition.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-17",
+   "kind": "exclusion",
+   "check": "Has hemiplegic migraine?",
+   "reason": "PMH nil covers this condition.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-18",
+   "kind": "exclusion",
+   "check": "Has retinal migraine?",
+   "reason": "PMH nil covers this condition.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-19",
+   "kind": "exclusion",
+   "check": "Has only migraine aura without headache?",
+   "reason": "PMH nil covers this condition.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-20",
+   "kind": "exclusion",
+   "check": "Has pure menstrual migraine?",
+   "reason": "PMH nil covers this condition.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-21",
+   "kind": "exclusion",
+   "check": "Has a trigeminal autonomic cephalalgia (e.g. cluster headache)?",
+   "reason": "PMH nil covers cluster headache and similar conditions.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-22",
+   "kind": "exclusion",
+   "check": "Has a facial neuralgia?",
+   "reason": "PMH nil covers facial neuralgia.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-23",
+   "kind": "exclusion",
+   "check": "Has a secondary headache disorder (other than medication overuse headache)?",
+   "reason": "PMH nil covers secondary headache disorders.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-24",
+   "kind": "exclusion",
+   "check": "Started or changed a migraine preventive in the past 12 weeks?",
+   "reason": "The medication history is incomplete regarding preventive changes.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-25",
+   "kind": "exclusion",
+   "check": "Used opioids or butalbital on 5+ days a month for at least 3 months?",
+   "reason": "Opioid or butalbital use is not mentioned, and the drug history is not stated to be complete.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06972056-26",
+   "kind": "exclusion",
+   "check": "Has current or past epilepsy?",
+   "reason": "PMH nil covers epilepsy.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-27",
+   "kind": "exclusion",
+   "check": "Has severe hepatic impairment?",
+   "reason": "PMH nil covers liver disease.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06972056-28",
+   "kind": "exclusion",
+   "check": "Has moderate or worse renal impairment?",
+   "reason": "PMH nil covers kidney disease.",
+   "answer": "general_no",
+   "quote": "PMH:Nil",
+   "quote_found": true
+  }
+ ]
+}

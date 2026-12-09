@@ -1,0 +1,627 @@
+{
+ "answers": {
+  "NCT06216535-01": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06216535-02": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06216535-03": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06216535-04": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06216535-05": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06216535-06": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06216535-07": {
+   "v1_transcript": "no",
+   "v2_ai_note": "no",
+   "v3_doctor_note": "no"
+  },
+  "NCT06216535-08": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT06216535-09": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06216535-10": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06216535-11": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-01": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-02": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-03": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-04": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-05": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-06": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-07": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-08": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-09": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06453512-10": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-11": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-12": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-13": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06453512-14": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-01": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-02": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-03": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-04": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-05": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-06": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-07": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-08": {
+   "v1_transcript": "no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT06972056-09": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-10": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-11": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-12": {
+   "v1_transcript": "yes",
+   "v2_ai_note": "yes",
+   "v3_doctor_note": "yes"
+  },
+  "NCT06972056-13": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-14": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT06972056-15": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-16": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-17": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-18": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-19": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-20": {
+   "v1_transcript": "no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "no"
+  },
+  "NCT06972056-21": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-22": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-23": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-24": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-25": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-26": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-27": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT06972056-28": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-01": {
+   "v1_transcript": "no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT07118748-02": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-03": {
+   "v1_transcript": "yes",
+   "v2_ai_note": "yes",
+   "v3_doctor_note": "yes"
+  },
+  "NCT07118748-04": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-05": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-06": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-07": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-08": {
+   "v1_transcript": "no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT07118748-09": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-10": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-11": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-12": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-13": {
+   "v1_transcript": "no",
+   "v2_ai_note": "no",
+   "v3_doctor_note": "no"
+  },
+  "NCT07118748-14": {
+   "v1_transcript": "no",
+   "v2_ai_note": "no",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-15": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07118748-16": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07118748-17": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-01": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-02": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-03": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-04": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-05": {
+   "v1_transcript": "no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT07330856-06": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-07": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-08": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-09": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-10": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-11": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-12": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-13": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-14": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-15": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-16": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-17": {
+   "v1_transcript": "yes",
+   "v2_ai_note": "yes",
+   "v3_doctor_note": "yes"
+  },
+  "NCT07330856-18": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-19": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-20": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-21": {
+   "v1_transcript": "yes",
+   "v2_ai_note": "yes",
+   "v3_doctor_note": "yes"
+  },
+  "NCT07330856-22": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-23": {
+   "v1_transcript": "general_no",
+   "v2_ai_note": "general_no",
+   "v3_doctor_note": "general_no"
+  },
+  "NCT07330856-24": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-25": {
+   "v1_transcript": "no",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "no"
+  },
+  "NCT07330856-26": {
+   "v1_transcript": "no",
+   "v2_ai_note": "no",
+   "v3_doctor_note": "no"
+  },
+  "NCT07330856-27": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  },
+  "NCT07330856-28": {
+   "v1_transcript": "not_enough_info",
+   "v2_ai_note": "not_enough_info",
+   "v3_doctor_note": "not_enough_info"
+  }
+ },
+ "consult": "day1_consultation01",
+ "notes": {},
+ "review_changes": [
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT06972056-08",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir' (missed on first pass)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT07118748-01",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir' (missed on first pass)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT07118748-08",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir' (missed on first pass)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT07330856-05",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir' (missed on first pass)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT07330856-25",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir' (missed on first pass)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "general_no",
+   "id": "NCT06972056-20",
+   "to": "no",
+   "version": "v1_transcript",
+   "why": "transcript says 'sir', so no menstrual migraine (same as doctor's note)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "general_no",
+   "id": "NCT07330856-21",
+   "to": "yes",
+   "version": "v1_transcript",
+   "why": "he has asthma"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "general_no",
+   "id": "NCT07330856-21",
+   "to": "yes",
+   "version": "v2_ai_note",
+   "why": "he has asthma"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "general_no",
+   "id": "NCT07330856-21",
+   "to": "yes",
+   "version": "v3_doctor_note",
+   "why": "he has asthma"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT06972056-12",
+   "to": "yes",
+   "version": "v1_transcript",
+   "why": "asthma is a contraindication to propranolol"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT06972056-12",
+   "to": "yes",
+   "version": "v2_ai_note",
+   "why": "asthma is a contraindication to propranolol"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT06972056-12",
+   "to": "yes",
+   "version": "v3_doctor_note",
+   "why": "asthma is a contraindication to propranolol"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "yes",
+   "id": "NCT06216535-03",
+   "to": "not_enough_info",
+   "version": "v2_ai_note",
+   "why": "an inhaler could be any type (Ventolin, LABA, SAMA, LAMA...)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "yes",
+   "id": "NCT06216535-03",
+   "to": "not_enough_info",
+   "version": "v3_doctor_note",
+   "why": "an inhaler could be any type (Ventolin, LABA, SAMA, LAMA...)"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "no",
+   "id": "NCT07118748-15",
+   "to": "general_no",
+   "version": "v2_ai_note",
+   "why": "AI note rules out severe kidney failure only as a general no"
+  },
+  {
+   "date": "2026-12-09",
+   "from": "not_enough_info",
+   "id": "NCT06216535-08",
+   "to": "no",
+   "version": "v3_doctor_note",
+   "why": "'Nil smoking hx' = no smoking history at all; transcript 'I don't smoke' and AI note 'non-smoker' stay can't tell (current only)"
+  }
+ ],
+ "updated": "2026-12-09 14:33:41"
+}

@@ -1,0 +1,161 @@
+{
+ "consult_id": "day2_consultation04",
+ "version": "v2_ai_note",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The document never states the patient's sex directly, and a name alone does not count.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient said they are 45, which is between 18 and 65.",
+   "answer": "yes",
+   "quote": "patient stated age 45",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "The visit was about chest symptoms, and urinary symptoms are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "Methotrexate suppresses the immune system, which is a risk factor for a complicated urinary infection.",
+   "answer": "yes",
+   "quote": "Methotrexate (for SLE)",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "French health insurance is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Consent to the study is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "The medical history lists only SLE and says nil else, so it excludes a urinary tract anomaly.",
+   "answer": "general_no",
+   "quote": "SLE. Nil else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "The patient's sex and pregnancy status are not stated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "The medical history says nil apart from SLE, so it excludes repeated cystitis.",
+   "answer": "general_no",
+   "quote": "SLE. Nil else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "The medical history says nil apart from SLE, so it excludes cancer.",
+   "answer": "general_no",
+   "quote": "SLE. Nil else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "The patient takes methotrexate, an immunosuppressant.",
+   "answer": "yes",
+   "quote": "Methotrexate (for SLE)",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "The medical history says nil apart from SLE, so it excludes a blood disorder.",
+   "answer": "general_no",
+   "quote": "SLE. Nil else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "The patient reports feeling feverish, and the plan describes the presentation as including fever.",
+   "answer": "yes",
+   "quote": "Feels slightly feverish.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "The patient has pain in the right side of the back.",
+   "answer": "yes",
+   "quote": "Pain catches in R side of back on deep inspiration",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "The medical history says nil apart from SLE, so it excludes renal failure.",
+   "answer": "general_no",
+   "quote": "SLE. Nil else.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Neither refusal of consent nor earlier participation in the study is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

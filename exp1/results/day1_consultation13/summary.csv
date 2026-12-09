@@ -1,0 +1,16 @@
+consult_id,trial,nct_id,version,checks,yes,no,general_no,not_enough_info,answered_strict,answered_generous,match_strict,match_generous,quotes_not_found
+day1_consultation13,asthma,NCT06216535,v1_transcript,11,2,0,8,1,2,10,Not a match,Not a match,0
+day1_consultation13,asthma,NCT06216535,v2_ai_note,11,2,0,8,1,2,10,Not a match,Not a match,0
+day1_consultation13,asthma,NCT06216535,v3_doctor_note,11,1,0,8,2,1,9,Not a match,Not a match,0
+day1_consultation13,eczema (atopic dermatitis),NCT06453512,v1_transcript,14,0,0,4,10,0,4,Can't tell,Not a match,0
+day1_consultation13,eczema (atopic dermatitis),NCT06453512,v2_ai_note,14,0,0,4,10,0,4,Can't tell,Not a match,0
+day1_consultation13,eczema (atopic dermatitis),NCT06453512,v3_doctor_note,14,0,0,4,10,0,4,Can't tell,Not a match,0
+day1_consultation13,migraine,NCT06972056,v1_transcript,28,1,1,8,18,2,10,Can't tell,Can't tell,0
+day1_consultation13,migraine,NCT06972056,v2_ai_note,28,1,3,13,11,4,17,Not a match,Not a match,0
+day1_consultation13,migraine,NCT06972056,v3_doctor_note,28,0,2,11,15,2,13,Can't tell,Can't tell,0
+day1_consultation13,urinary tract infection (acute cystitis),NCT07118748,v1_transcript,17,1,1,6,9,2,8,Can't tell,Can't tell,0
+day1_consultation13,urinary tract infection (acute cystitis),NCT07118748,v2_ai_note,17,2,1,6,8,3,9,Can't tell,Can't tell,0
+day1_consultation13,urinary tract infection (acute cystitis),NCT07118748,v3_doctor_note,17,0,1,6,10,1,7,Can't tell,Can't tell,0
+day1_consultation13,acute respiratory tract infection (cough/cold),NCT07330856,v1_transcript,28,1,0,7,20,1,8,Can't tell,Can't tell,0
+day1_consultation13,acute respiratory tract infection (cough/cold),NCT07330856,v2_ai_note,28,1,0,7,20,1,8,Can't tell,Can't tell,0
+day1_consultation13,acute respiratory tract infection (cough/cold),NCT07330856,v3_doctor_note,28,0,1,9,18,1,10,Can't tell,Can't tell,0

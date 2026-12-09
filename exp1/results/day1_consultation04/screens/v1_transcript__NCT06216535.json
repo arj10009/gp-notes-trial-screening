@@ -1,0 +1,107 @@
+{
+ "consult_id": "day1_consultation04",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "Age is not stated; being a working accountant only shows he is an adult.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is not mentioned, but the patient says he is being treated for nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "No inhaler is mentioned, and the patient says he takes nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "Exacerbations are not mentioned, but the patient is being treated for nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic is mentioned, and the patient says he takes nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Substance use disorder is not mentioned, but the patient is being treated for nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "He currently smokes cigars occasionally.",
+   "answer": "yes",
+   "quote": "yeah occasionally, you know, cigars and things on company parties",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "Occasional cigar smoking is not enough to work out pack-years.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression is not mentioned, but the patient is being treated for nothing and denies low mood from stress.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "These conditions are not mentioned, but the patient is being treated for nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking or, I'm being treated for",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "No antidepressant is mentioned, and the patient says he takes nothing.",
+   "answer": "general_no",
+   "quote": "there isn't anything that I'm taking",
+   "quote_found": true
+  }
+ ]
+}

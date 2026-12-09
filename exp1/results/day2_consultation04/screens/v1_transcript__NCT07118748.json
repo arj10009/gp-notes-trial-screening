@@ -1,0 +1,161 @@
+{
+ "consult_id": "day2_consultation04",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The document gives only first names and no direct sex words such as he, she or Mrs.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "The patient says she is 45, which is between 18 and 65.",
+   "answer": "yes",
+   "quote": "Forty five.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "The visit is about breathing and chest symptoms, and urinary symptoms are never mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "She takes methotrexate, but the document does not show whether this counts as a risk factor for a complicated urinary infection.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Insurance cover is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Consent to the study is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "She has no diagnoses other than SLE, which covers a urinary tract anomaly.",
+   "answer": "general_no",
+   "quote": "Do you have any other , diagnoses? Any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "Pregnancy is not mentioned, and her sex is not stated directly.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "She has no diagnoses other than SLE, which covers repeated cystitis.",
+   "answer": "general_no",
+   "quote": "Do you have any other , diagnoses? Any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Lung cancer was only a worry and was not diagnosed, and she has no diagnoses other than SLE.",
+   "answer": "general_no",
+   "quote": "Do you have any other , diagnoses? Any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "She takes methotrexate regularly for SLE, and methotrexate suppresses the immune system.",
+   "answer": "yes",
+   "quote": "Methotrexate, Methotrexate",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "She has no diagnoses other than SLE, which covers blood disorders.",
+   "answer": "general_no",
+   "quote": "Do you have any other , diagnoses? Any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "She reports a slight fever.",
+   "answer": "yes",
+   "quote": "I've got a bit of slight fever",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "She reports pain in the right side of her back when she breathes deeply.",
+   "answer": "yes",
+   "quote": "right-hand side of my back",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "She has no diagnoses other than SLE, which covers kidney failure.",
+   "answer": "general_no",
+   "quote": "Do you have any other , diagnoses? Any other illnesses at all?",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Refusing consent or taking part in this study before is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

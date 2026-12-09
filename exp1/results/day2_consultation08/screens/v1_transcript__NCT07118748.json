@@ -1,0 +1,161 @@
+{
+ "consult_id": "day2_consultation08",
+ "version": "v1_transcript",
+ "nct_id": "NCT07118748",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT07118748-01",
+   "kind": "inclusion",
+   "check": "Is a woman?",
+   "reason": "The doctor calls the patient \"sir\", which your rules treat as directly stating the patient is male, even though the name given is Sarah.",
+   "answer": "no",
+   "quote": "Thank you, sir.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-02",
+   "kind": "inclusion",
+   "check": "Aged 18 to 65?",
+   "reason": "Born 2 November 1992, so the patient is 34, which is between 18 and 65.",
+   "answer": "yes",
+   "quote": "it's the second of November, um, nineteen ninety two",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-03",
+   "kind": "inclusion",
+   "check": "Has symptoms of acute cystitis?",
+   "reason": "The patient denies any urinary symptoms, painful urination or passing urine more often.",
+   "answer": "no",
+   "quote": "Uh, no, there's been no problems there.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-04",
+   "kind": "exclusion",
+   "check": "Has any risk factor for a complicated urinary infection?",
+   "reason": "The document does not clearly say whether there are risk factors for a complicated urinary infection.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-05",
+   "kind": "inclusion",
+   "check": "Covered by the French public health insurance system?",
+   "reason": "Health insurance is not mentioned; the consultation takes place in London.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-06",
+   "kind": "inclusion",
+   "check": "Has signed consent?",
+   "reason": "Trial consent is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-07",
+   "kind": "exclusion",
+   "check": "Has an anomaly of the urinary tract?",
+   "reason": "No urinary tract anomaly is mentioned, and there is no complete past medical history covering it.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-08",
+   "kind": "exclusion",
+   "check": "Is pregnant?",
+   "reason": "The patient is called \"sir\", which your rules treat as male, and a man cannot be pregnant.",
+   "answer": "no",
+   "quote": "Thank you, sir.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-09",
+   "kind": "exclusion",
+   "check": "Had more than 3 episodes of cystitis in the past year?",
+   "reason": "Past episodes of cystitis are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-10",
+   "kind": "exclusion",
+   "check": "Has cancer?",
+   "reason": "Cancer is not mentioned, but the patient makes a general statement that they have had no major past illnesses, which covers it.",
+   "answer": "general_no",
+   "quote": "I haven't really had any, uh, major illnesses in the past",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-11",
+   "kind": "exclusion",
+   "check": "Is immunosuppressed?",
+   "reason": "Immunosuppression is not mentioned; there are no major past illnesses and the only medication is Seroxat.",
+   "answer": "general_no",
+   "quote": "I haven't really had any, uh, major illnesses in the past",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-12",
+   "kind": "exclusion",
+   "check": "Has a blood disorder (haemopathy)?",
+   "reason": "No blood disorder is mentioned, and the general statement of no major past illnesses covers it.",
+   "answer": "general_no",
+   "quote": "I haven't really had any, uh, major illnesses in the past",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-13",
+   "kind": "exclusion",
+   "check": "Has a fever?",
+   "reason": "The patient reports a fever for the past week.",
+   "answer": "yes",
+   "quote": "I've been struggling with fever for the past week.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-14",
+   "kind": "exclusion",
+   "check": "Has back pain?",
+   "reason": "The patient reports long-standing back pain and is seeing a physiotherapist for it.",
+   "answer": "yes",
+   "quote": "I've been struggling with back pain for quite a while",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-15",
+   "kind": "exclusion",
+   "check": "Has severe renal failure?",
+   "reason": "Renal failure is not mentioned, and the general statement of no major past illnesses covers it.",
+   "answer": "general_no",
+   "quote": "I haven't really had any, uh, major illnesses in the past",
+   "quote_found": true
+  },
+  {
+   "id": "NCT07118748-16",
+   "kind": "exclusion",
+   "check": "Refuses consent or took part in this study before?",
+   "reason": "Refusing consent and taking part in this study before are not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT07118748-17",
+   "kind": "exclusion",
+   "check": "Is under guardianship?",
+   "reason": "Guardianship is not mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

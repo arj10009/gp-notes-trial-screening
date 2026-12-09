@@ -1,0 +1,107 @@
+{
+ "consult_id": "day3_consultation06",
+ "version": "v1_transcript",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "He gives a date of birth in 1980, which makes him about 46.",
+   "answer": "yes",
+   "quote": "six, twelve, uh, eighty.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma isn't mentioned, and he says he has no significant past medical history apart from eczema and a penicillin allergy.",
+   "answer": "general_no",
+   "quote": "Uh, no, not really. Uh, a bit of eczema and I'm allergic to penicillin.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "The doctor asks about regular medication but no answer is recorded, and no inhaler is mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "No asthma exacerbations are mentioned, and he says he has no significant past medical history.",
+   "answer": "general_no",
+   "quote": "Uh, no, not really. Uh, a bit of eczema and I'm allergic to penicillin.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic or other medication list is recorded.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Substance use disorder isn't mentioned, and he says he has no significant past medical history.",
+   "answer": "general_no",
+   "quote": "Uh, no, not really. Uh, a bit of eczema and I'm allergic to penicillin.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "Tobacco use isn't discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "Smoking history isn't discussed.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "Depression isn't mentioned, and he says he has no significant past medical history.",
+   "answer": "general_no",
+   "quote": "Uh, no, not really. Uh, a bit of eczema and I'm allergic to penicillin.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "No psychotic or bipolar illness is mentioned, and he says he has no significant past medical history.",
+   "answer": "general_no",
+   "quote": "Uh, no, not really. Uh, a bit of eczema and I'm allergic to penicillin.",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "His answer to the regular medication question isn't recorded; only antihistamines are mentioned.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "consult_id": "day1_consultation04",
+ "version": "v3_doctor_note",
+ "nct_id": "NCT06216535",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "id": "NCT06216535-01",
+   "kind": "inclusion",
+   "check": "Aged 18 to 75?",
+   "reason": "The patient's age is not stated anywhere in the document.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-02",
+   "kind": "inclusion",
+   "check": "Has moderate-to-severe persistent asthma?",
+   "reason": "Asthma is not mentioned, and the medical history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-03",
+   "kind": "inclusion",
+   "check": "Uses a medium- or high-dose inhaled corticosteroid inhaler?",
+   "reason": "No inhaler is mentioned, and the drug history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "DH: nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-04",
+   "kind": "inclusion",
+   "check": "Had 2 or more severe exacerbations needing 3+ days of oral steroids in the past year?",
+   "reason": "No exacerbations are mentioned, and the medical history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-05",
+   "kind": "exclusion",
+   "check": "Is currently on a biologic for asthma (e.g. benralizumab, dupilumab) that was started less than 6 months ago?",
+   "reason": "No biologic is mentioned, and the drug history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "DH: nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-06",
+   "kind": "exclusion",
+   "check": "Has a current substance use disorder?",
+   "reason": "Only occasional smoking and drinking are noted, and the medical history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-07",
+   "kind": "exclusion",
+   "check": "Currently uses tobacco?",
+   "reason": "The patient is described as an occasional smoker.",
+   "answer": "yes",
+   "quote": "Occasional smoker",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-08",
+   "kind": "exclusion",
+   "check": "Has more than 10 pack-years of lifetime smoking?",
+   "reason": "The patient smokes occasionally, but the amount and duration are not given, so pack-years can't be calculated.",
+   "answer": "not_enough_info",
+   "quote": "",
+   "quote_found": null
+  },
+  {
+   "id": "NCT06216535-09",
+   "kind": "exclusion",
+   "check": "Currently diagnosed with major depressive disorder?",
+   "reason": "The patient has no mood symptoms, which rules out current major depressive disorder.",
+   "answer": "no",
+   "quote": "No mood sx",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-10",
+   "kind": "exclusion",
+   "check": "Diagnosed with bipolar disorder, schizophrenia or schizoaffective disorder?",
+   "reason": "None of these conditions is mentioned, and the medical history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "PMH: Nil",
+   "quote_found": true
+  },
+  {
+   "id": "NCT06216535-11",
+   "kind": "exclusion",
+   "check": "Currently taking an antidepressant?",
+   "reason": "No antidepressant is mentioned, and the drug history is recorded as nil.",
+   "answer": "general_no",
+   "quote": "DH: nil",
+   "quote_found": true
+  }
+ ]
+}
