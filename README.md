@@ -1,184 +1,96 @@
-# Can a clinical-trial screener find what it needs in a GP's records?
+# Can an AI scribe's note help find patients for clinical trials?
 
-Clinical trials struggle to find patients. Much of what decides whether someone qualifies is said out loud in a GP (family doctor) consult: age, smoking, medications, past illnesses. But whoever screens patients for a trial, whether a research nurse or an AI, usually only sees what was written down.
+**Yes. It was almost as useful as the full conversation, and more useful than the doctor's own note.**
 
-This project measures how much of that survives, from **the conversation**, to **an AI scribe's note**, to **the doctor's own note**.
+I took 57 mock GP (family doctor) consults and asked the same 98 clinical trial questions of three versions of each one: the full conversation, an AI scribe's note, and the note the doctor wrote.
 
-**Headline result.** Across 57 mock GP consults and 5 real trials:
-- The AI scribe note kept almost as many trial-relevant facts as the full transcript: **564 vs 587**.
-- The doctors' own notes kept about half: **332**.
-- The biggest single loss was the patient's **age**. It was said in 49 of 57 consults, kept in 25 AI notes, and kept in 0 doctor's notes.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/answered-dark.svg">
+  <img alt="Trial questions each version could answer. Full conversation 587, AI scribe's note 564, doctor's own note 332." src="figures/answered-light.svg" width="100%">
+</picture>
 
-*By Arjun Srikanth, GP registrar. Built with Claude Code; all model calls use Claude Opus 5.5.*
+<sub>"Answered" means a clear yes or no.</sub>
 
----
+*By Arjun Srikanth, GP registrar (family medicine trainee) and mathematician. Built with Claude Code.*
 
-## How it works
+## Why I did this
 
-```
-57 GP consults ──► 3 versions of each ──► AI screener ──► 98 yes/no checks from 5 real trials
-                   1. transcript                          × 3 versions × 57 consults
-                   2. AI scribe note                      = 16,758 answers
-                   3. doctor's own note
-```
+Clinical trials struggle to find patients. Much of what decides whether someone fits a trial comes up in an ordinary GP visit: their age, whether they smoke, what they take, what they've had before.
 
-1. **The consults.** [PriMock57](https://github.com/babylonhealth/primock57): 57 mock UK GP consults, with real GPs and Babylon staff playing the patients (Babylon Health, CC BY 4.0). Each comes with its transcript and the GP's own note.
-2. **Three versions of each consult.**
-   - **Transcript:** everything that was said (median 1,623 words).
-   - **AI scribe note:** an AI writes a normal UK GP note from the transcript (median 321 words). It is only told it is a GP scribe, never told about trials, and told to record only what was said.
-   - **Doctor's note:** what the GP actually wrote (median 127 words).
-3. **Five real trials** from ClinicalTrials.gov, each matching a common GP problem:
+But whoever is looking for patients usually sees only what got written down. I wanted to know what goes missing on the way, and whether AI scribes change that.
 
-   | Trial | Where | Checks |
-   |---|---|---|
-   | Asthma ([NCT06216535](https://clinicaltrials.gov/study/NCT06216535)) | US | 11 |
-   | Eczema ([NCT06453512](https://clinicaltrials.gov/study/NCT06453512)) | UK | 14 |
-   | Migraine ([NCT06972056](https://clinicaltrials.gov/study/NCT06972056)) | US | 28 |
-   | Urine infection ([NCT07118748](https://clinicaltrials.gov/study/NCT07118748)) | France | 17 |
-   | Cough/cold ([NCT07330856](https://clinicaltrials.gov/study/NCT07330856)) | France | 28 |
+## How it worked
 
-   Each trial's entry rules are split into yes/no checks, such as "Aged 18 to 75?" or "Currently uses tobacco?". All 98 are kept, including ones a consult can never settle, such as consent or blood tests.
-4. **The screener.** The same AI with the same instructions reads each version and answers every check with a word-for-word quote. There are four possible answers:
-   - **Yes / No:** the document mentions it, or common sense makes it certain (a man can't be pregnant).
-   - **General no:** only a blanket statement covers it, for example "no other medications" for a question about a medicine.
-   - **Can't tell:** anything else. That includes something missing from a list: "PMH: asthma" doesn't rule out depression.
-5. **Two counts.**
-   - **Strict:** only Yes and No count as answered.
-   - **Generous:** General no counts too.
-6. **Match verdict**, worked out from the answers, not by the AI:
-   - **Not a match:** any entry rule is broken.
-   - **Match:** every entry rule is met.
-   - **Can't tell:** anything in between.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/method-dark.svg">
+  <img alt="57 GP consults, times 3 versions of each, times 98 trial questions, equals 16,758 answers." src="figures/method-light.svg" width="100%">
+</picture>
 
-The screener's instructions went through 5 versions on consult 1, and version 4 was kept. Problems found along the way are logged in [`exp1/issues.csv`](exp1/issues.csv).
+1. **An AI scribe wrote a note** from each conversation. It was told to record only what was said, and it was never told about trials.
+2. **An AI screener read each version** and answered every question, such as "Aged 18 to 75?" or "Currently uses tobacco?". Every yes or no needed a quote to back it up.
+3. **I counted the clear answers.** Most questions can't be settled in any GP visit, because they need things like blood tests or signed consent. Even the full conversation answered only about 1 in 10.
 
-## Can the screener be trusted?
+The questions come from five real trials: [asthma](https://clinicaltrials.gov/study/NCT06216535), [eczema](https://clinicaltrials.gov/study/NCT06453512), [migraine](https://clinicaltrials.gov/study/NCT06972056), [urine infection](https://clinicaltrials.gov/study/NCT07118748) and [cough or cold](https://clinicaltrials.gov/study/NCT07330856).
 
-A GP (the author) answered all 294 checks for consult 1 himself, one version at a time, without seeing the screener's answers.
+## What I found
 
-| | Transcript | AI note | Doctor's note |
+### 1. The AI note answered as many medical questions as the conversation
+
+Leave out age, sex and pregnancy, and the AI note answered 330 questions against the conversation's 326. The doctor's note answered 270.
+
+**Most of what the doctor's note was missing was the basics.** Age, sex and pregnancy explain 199 of the 255 questions between it and the conversation.
+
+### 2. Age was the biggest loss, and the easiest to fix
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/age-dark.svg">
+  <img alt="Consults where the patient's age can be found. Full conversation 50 of 57, AI scribe's note 25 of 57, doctor's own note 0 of 57." src="figures/age-light.svg" width="100%">
+</picture>
+
+<sub>Each dot is one consult.</sub>
+
+Four of the five trials have an age limit. In 24 of the 25 consults where the AI note lost the age, it said the patient's ID was confirmed but didn't write down the age or date of birth.
+
+### 3. The AI wrote down the patient's sex when nobody had said it
+
+In 22 consults, the AI note gave the patient's sex, usually as "he" or "she", although nobody said it in words. It was probably going by the name or other clues. It never contradicted the other versions, but it was still a guess written as a fact.
+
+### 4. These notes can rule patients out, but not in
+
+No version of any consult confirmed a full match, because every trial has rules a GP visit can't settle. Out of 285 patient and trial pairs, the conversation ruled out 97, the AI note 101 and the doctor's note 84.
+
+## One patient, three versions
+
+A patient with a swollen elbow ([conversation](exp1/results/day2_consultation02/v1_transcript.txt), [AI note](exp1/results/day2_consultation02/v2_ai_note.txt), [doctor's note](exp1/results/day2_consultation02/v3_doctor_note.txt)):
+
+| | Said in the consult | AI scribe's note | Doctor's own note |
 |---|---|---|---|
-| Screener agrees with the GP (strict) | 96 of 98 (98%) | 97 of 98 (99%) | 95 of 98 (97%) |
+| **Medicines** | "Are you on any medication on a regular basis?" "Uh, no." | ✅ "Nil regular" | ✅ "not on any medication" |
+| **Eczema** | "Do you suffer from eczema at all?" "No." | ✅ "no hx of eczema" | ❌ Only "PMHx: nil of note" |
+| **Age** | "I'm uh, fifty three." | ❌ "ID confirmed (name and DOB)" | ❌ Not mentioned |
 
-There were 6 disagreements out of 294:
-- **3 screener mistakes.** For example, it didn't rule out menstrual migraine for a man.
-- **3 judgement calls.** Does lower abdominal pain count as a bladder-infection symptom?
+## What I'd take from this if I were building an AI scribe
 
-Agreement on all four answers exactly is lower (50–64%). That's because the GP used "General no" more loosely than the screener's rules allow, treating "PMH: asthma" as ruling out other conditions. This only affects the generous count. Details: [`scoring.csv`](exp1/results/day1_consultation01/scoring.csv).
+- **Write the value, not just the check.** "ID confirmed" helps nobody later. "Age 53" does.
+- **Take age and sex from the patient record.** The record already has them, so the note doesn't need to guess.
+- **Keep the specific "no".** "No headaches" can answer a trial question. "Past history: nil" often can't.
+- **Test notes on what they'll be used for.** A note can read well and still miss what the next person needs.
 
-## Results: 57 consults
+## How far you can trust it
 
-### 1. Checks answered
+**I checked the AI screener against my own judgement.** I answered all 294 questions for one consult before seeing its answers. Comparing clear yeses and nos, we agreed on 92% to 95%, depending on the version. I then went back over the disagreements and corrected 16 of my own answers, such as missing a "Good morning sir". That took agreement to 97% to 99%.
 
-| | Strict | Generous | Per consult (strict) |
-|---|---|---|---|
-| Transcript | 587 of 5,586 (10.5%) | 1,573 (28.2%) | 10.3 |
-| AI scribe note | 564 (10.1%) | 1,447 (25.9%) | 9.9 |
-| Doctor's note | 332 (5.9%) | 1,059 (19.0%) | 5.8 |
+**What to keep in mind:**
+- These are mock consults in one country's style, with staff playing the patients.
+- I checked one consult by hand, not all 57. It's also the one I used to tune the screener.
+- The same AI model wrote the notes and screened them.
+- Each consult was run once, so small gaps like 330 against 326 could be chance.
 
-Most checks can't be answered by any version, because they need tests, severity scores or consent that a GP consult never covers.
+## Look closer
 
-### 2. Facts lost and gained
+- [Full method and results](docs/METHODS.md), including how to run it yourself
+- [Every result in one table](exp1/results/all_consults.csv)
+- [My answers against the AI's, question by question](exp1/results/day1_consultation01/scoring.csv)
+- [Problems I found along the way, and what I did about them](exp1/issues.csv)
 
-A fact is **lost** when one version answers a check and the next one doesn't. It's **gained** the other way round.
-
-| From → to | Answered in first | Lost | Gained |
-|---|---|---|---|
-| Transcript → AI note | 587 | 160 (27%) | 137 |
-| Transcript → doctor's note | 587 | 348 (59%) | 93 |
-| AI note → doctor's note | 564 | 305 (54%) | 73 |
-
-### 3. Age and sex
-
-| Consults where it is stated (of 57) | Transcript | AI note | Doctor's note |
-|---|---|---|---|
-| Age | 49 | 25 | **0** |
-| Sex | 22 | 41 | 19 |
-
-- **Age** is said in most consults ("I'm 31") but rarely written down, and 4 of the 5 trials have an age limit.
-- **Sex** is stated *more* often in the AI note than in the transcript. The scribe writes "He reports…" even when nobody said he or she out loud; it seems to go by the patient's name. It never contradicted another version.
-
-### 4. Match verdicts
-
-No version of any consult was ever a confirmed **Match**, because every trial has rules that a consult can't settle. The useful signal is ruling patients **out**. Of 285 consult–trial pairs (strict), the screener ruled out:
-- 97 from the transcript
-- 101 from the AI note
-- 84 from the doctor's note
-
-## What it means
-
-- **An AI scribe note is almost as good a source for trial screening as the full transcript,** and much better than the doctor's own note (564 vs 332 facts).
-- **Doctors' notes are short.** They keep the clinical story and leave out background that trials need, most of all age.
-- **Notes can also add facts.** In consult 1 the doctor wrote "nil smoking history" after only asking "do you smoke at all?".
-- **Age and sex matter less in practice.** In a real GP system they sit in the patient record, not the note.
-
-## Limitations
-
-- The screener was checked against a GP's answers on 1 consult (294 answers), not all 57.
-- Each consult was run once. Repeating consult 1 changed 1.7% of answers.
-- The consults are mock consults with staff playing patients, all in one country's GP style (UK).
-- The scribe and the screener are the same model (Claude Opus 5.5).
-- The 98 checks were split from the trials' published entry rules with AI help.
-- 50 of 4,079 quotes (1.2%) didn't match the document word for word.
-
-## What's next
-
-- **Stage 2:** tell the scribe to always record the patient's sex, and see what changes.
-- **Stage 3:** tell the scribe to write blanket statements ("no other medications") when the consult supports them, and count any it invents.
-- **Experiment 2:** can AI match patients to the right trial? It will be scored against expert labels from TREC Clinical Trials 2022.
-
-## Look at the results yourself
-
-- [`exp1/results/all_consults.csv`](exp1/results/all_consults.csv): every consult × trial × version. GitHub shows it as a table.
-- `exp1/results/all_consults.html`: the summary page (download it and open it in a browser).
-- `exp1/results/<consult>/report.html`: each consult's 3 versions, with every answer, its quote and its reason.
-- `exp1/results/day1_consultation01/scoring.html`: screener vs GP, with every disagreement.
-
-## Run it yourself
-
-You need Python 3 and the [Claude Code](https://claude.com/claude-code) CLI, signed in. Every model call runs as `claude -p`.
-
-```bash
-python3 exp1/run.py --consult day1_consultation01   # one consult: 1 scribe call + 15 screener calls
-```
-
-```bash
-python3 exp1/run_all.py                             # all 57 consults, about 30 minutes
-```
-
-```bash
-python3 exp1/aggregate.py                           # the summary across consults
-```
-
-```bash
-python3 exp1/answer_tool.py --consult day1_consultation01   # answering page for your own answer key
-```
-
-```bash
-python3 exp1/score.py --consult day1_consultation01         # screener vs your answers
-```
-
-The cache of raw model responses isn't in the repo, so a fresh run makes new calls, and a few answers may differ.
-
-## What's in the repo
-
-| Path | What it is |
-|---|---|
-| `exp1/run.py` | Everything for one consult: scribe note, screener, counts, report. The prompts are here. |
-| `exp1/run_all.py` | Runs all 57 consults |
-| `exp1/aggregate.py` | Adds up all consults |
-| `exp1/checklists.json` | The 5 trials and their 98 checks |
-| `exp1/answer_tool.py` | Page for a clinician to write the answer key |
-| `exp1/score.py` | Compares the screener with the answer key |
-| `exp1/compare_runs.py` | History of the 5 screener instruction versions on consult 1 |
-| `exp1/issues.csv` | Problems found, their causes and fixes |
-| `exp1/answer_sheets/` | The GP's answer key for consult 1 |
-| `exp1/results/` | All outputs, one folder per consult |
-| `data/primock57/` | The 57 consults |
-| `scripts/prepare_primock57.py` | Turns PriMock57's transcripts into readable dialogues |
-
-## Sources
-
-- PriMock57: Papadopoulos Korfiatis et al., 2022. https://github.com/babylonhealth/primock57 (CC BY 4.0)
-- Trials: ClinicalTrials.gov (links above)
-- TREC Clinical Trials 2022: https://trec.nist.gov/data/trials2022.html, as packaged by TrialGPT (Jin et al., *Nature Communications* 2024): https://github.com/ncbi-nlp/TrialGPT
+<sub>Consults: [PriMock57](https://github.com/babylonhealth/primock57), Babylon Health, CC BY 4.0. AI model: Claude Opus 5.5.</sub>
