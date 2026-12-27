@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="Trial questions answered: Full conversation 587 (326 medical, 261 age, sex and pregnancy); AI scribe's note 564 (330 medical, 234 age, sex and pregnancy); Doctor's own note 332 (270 medical, 62 age, sex and pregnancy)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start">Trial questions each version could answer</text>
+<rect x="210" y="48" width="14" height="14" rx="3" fill="#257de0"/>
+<text x="232" y="61" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">Symptoms, history, medicines</text>
+<rect x="486" y="48" width="14" height="14" rx="3" fill="#f47230"/>
+<text x="508" y="61" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">Age, sex and pregnancy</text>
+<text x="194" y="113" font-size="19" font-weight="600" fill="#1f2328" text-anchor="end">Full conversation</text>
+<rect x="210" y="86" width="320.6" height="40" fill="#257de0"/>
+<path d="M532.6 86h251.6a5 5 0 0 1 5 5v30a5 5 0 0 1 -5 5h-251.6z" fill="#f47230"/>
+<text x="224" y="113" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">326</text>
+<text x="544.6" y="113" font-size="19" font-weight="700" fill="#191919" text-anchor="start">261</text>
+<text x="801.2" y="114" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">587</text>
+<text x="194" y="175" font-size="19" font-weight="600" fill="#1f2328" text-anchor="end">AI scribe's note</text>
+<rect x="210" y="148" width="324.5" height="40" fill="#257de0"/>
+<path d="M536.5 148h225.1a5 5 0 0 1 5 5v30a5 5 0 0 1 -5 5h-225.1z" fill="#f47230"/>
+<text x="224" y="175" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">330</text>
+<text x="548.5" y="175" font-size="19" font-weight="700" fill="#191919" text-anchor="start">234</text>
+<text x="778.6" y="176" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">564</text>
+<text x="194" y="237" font-size="19" font-weight="600" fill="#1f2328" text-anchor="end">Doctor's own note</text>
+<rect x="210" y="210" width="265.5" height="40" fill="#257de0"/>
+<path d="M477.5 210h56.0a5 5 0 0 1 5 5v30a5 5 0 0 1 -5 5h-56.0z" fill="#f47230"/>
+<text x="224" y="237" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">270</text>
+<text x="489.5" y="237" font-size="19" font-weight="700" fill="#191919" text-anchor="start">62</text>
+<text x="550.5" y="238" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">332</text>
+<path d="M210 78V258" stroke="#d1d9e0" stroke-width="1"/>
+</svg>

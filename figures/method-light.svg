@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 160" width="880" height="160" role="img" aria-label="57 GP consults times 3 versions times 98 trial questions equals 16,758 answers" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="188" height="158" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="95.0" y="58" font-size="44" font-weight="700" fill="#1f2328" text-anchor="middle">57</text>
+<text x="95.0" y="88" font-size="19" font-weight="600" fill="#1f2328" text-anchor="middle">GP consults</text>
+<text x="95.0" y="117" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">mock consults,</text>
+<text x="95.0" y="138" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">real GPs</text>
+<text x="210.0" y="90" font-size="30" font-weight="400" fill="#59636e" text-anchor="middle">×</text>
+<rect x="231" y="1" width="188" height="158" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="325.0" y="58" font-size="44" font-weight="700" fill="#1f2328" text-anchor="middle">3</text>
+<text x="325.0" y="88" font-size="19" font-weight="600" fill="#1f2328" text-anchor="middle">versions of each</text>
+<text x="325.0" y="117" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">conversation, AI note,</text>
+<text x="325.0" y="138" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">doctor's note</text>
+<text x="440.0" y="90" font-size="30" font-weight="400" fill="#59636e" text-anchor="middle">×</text>
+<rect x="461" y="1" width="188" height="158" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="555.0" y="58" font-size="44" font-weight="700" fill="#1f2328" text-anchor="middle">98</text>
+<text x="555.0" y="88" font-size="19" font-weight="600" fill="#1f2328" text-anchor="middle">trial questions</text>
+<text x="555.0" y="117" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">from 5 real</text>
+<text x="555.0" y="138" font-size="16" font-weight="400" fill="#59636e" text-anchor="middle">clinical trials</text>
+<text x="670.0" y="90" font-size="30" font-weight="400" fill="#59636e" text-anchor="middle">=</text>
+<rect x="691" y="1" width="188" height="158" rx="12" fill="#257de0" stroke="#257de0"/>
+<text x="785.0" y="58" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">16,758</text>
+<text x="785.0" y="88" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle">answers</text>
+<text x="785.0" y="117" font-size="16" font-weight="400" fill="#ffffff" text-anchor="middle">yes, no or</text>
+<text x="785.0" y="138" font-size="16" font-weight="400" fill="#ffffff" text-anchor="middle">can't tell</text>
+</svg>
