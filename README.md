@@ -2,9 +2,13 @@
 
 **Yes. It was almost as useful as the full conversation, and more useful than the doctor's own note.**
 
-The whole project in 78 seconds (captions, no sound):
+The whole project in two minutes, with sound:
 
-https://github.com/user-attachments/assets/70551e56-fc14-4a37-be55-e835dc99e28a
+
+
+https://github.com/user-attachments/assets/eb7ec038-15a2-407a-81d7-c3483b2c9558
+
+
 
 I took 57 mock GP (family doctor) consults and asked the same 98 clinical trial questions of three versions of each one: the full conversation, an AI scribe's note, and the note the doctor wrote.
 
