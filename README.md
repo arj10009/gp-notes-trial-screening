@@ -1,6 +1,6 @@
 # Can an AI scribe's note help find patients for clinical trials?
 
-**Yes. It was almost as useful as the full conversation, and more useful than the doctor's own note.**
+**Partly. It answered almost as many trial questions as the full conversation, but lost the patient's age half the time. It can rule patients out, but not in.**
 
 The whole project in two minutes, with sound:
 
